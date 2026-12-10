@@ -1,0 +1,27 @@
+# Write commands that you want to block
+blocked-commands:
+  - op
+  - gamemode
+  - gm
+  - gmc
+  - gms
+  - gma
+  - gmsp
+  - give
+# Block commands from console
+block-console: true
+
+# Write players name who can use these commands like this
+# trusted-players: [Player1,Player2]
+trusted-players: []
+
+# How often (in ticks, 20 = 1 second) to scan for players who got op
+check-interval-ticks: 10
+
+# Messages change karne ho to kar lena
+messages:
+  blocked-player: "&#DC2626C&#DF2E2Em&#E23737d&#E53F3FW&#E84747a&#EC5050r&#EF5858d&#F26060e&#F56969n&r ➠ &cThat command is disabled."
+  blocked-console: "&#DC2626C&#DF2E2Em&#E23737d&#E53F3FW&#E84747a&#EC5050r&#EF5858d&#F26060e&#F56969n&r ➠  That command is blocked."
+  alert-blocked: "&#DC2626C&#DF2E2Em&#E23737d&#E53F3FW&#E84747a&#EC5050r&#EF5858d&#F26060e&#F56969n&r ➠  &e{sender} &ftried to run &e/{command} &f- blocked."
+  alert-op: "&#DC2626C&#DF2E2Em&#E23737d&#E53F3FW&#E84747a&#EC5050r&#EF5858d&#F26060e&#F56969n&r ➠  &fOp was granted to &e{player}&f - op removed."
+  op-removed-player: "&#DC2626C&#DF2E2Em&#E23737d&#E53F3FW&#E84747a&#EC5050r&#EF5858d&#F26060e&#F56969n&r ➠  Your op status was removed."

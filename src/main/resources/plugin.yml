@@ -1,0 +1,16 @@
+name: CmdWarden
+version: '1.0.0'
+main: plugin.paper.CmdWarden
+api-version: '26.3'
+load: POSTWORLD
+description: Blocks configured commands, even from console, and removes unauthorized op
+
+commands:
+  cmdwarden:
+    description: CmdWarden command
+    usage: /cmdwarden <reload|logs>
+
+permissions:
+  cmdwarden.admin:
+    description: Use /cmdwarden reload
+    default: false
